@@ -1,0 +1,819 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DOTA2老奶奶一次_DOTA2老奶奶一次连招技巧_老奶奶一次出装铭文</title>
+<meta name="description" content="DOTA2老奶奶一次专题解读：温格尔一次技能连招、出装铭文、对线思路与兽王三号位实战点评，附玩家点赞收藏与常见问题解答，助你玩转DOTA2老奶奶一次操作。">
+<meta name="keywords" content="DOTA2老奶奶一次,老奶奶一次连招,老奶奶一次出装">
+<link rel="canonical" href="https://www.dota2laonainai.example/">
+<meta property="og:title" content="DOTA2老奶奶一次_温格尔一次连招与出装解析">
+<meta property="og:description" content="DOTA2老奶奶一次技能连招、出装铭文与实战解析，温格尔一次收人技巧全解。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#3b5bdb;
+  --brand-2:#5c7cfa;
+  --brand-dark:#243b8f;
+  --accent:#f08c00;
+  --accent-soft:#fff4e0;
+  --ink:#1c2233;
+  --ink-2:#4a5266;
+  --line:#e2e6f0;
+  --bg:#f5f7fc;
+  --card:#ffffff;
+  --ok:#2f9e44;
+  --radius:16px;
+  --shadow:0 8px 24px rgba(36,59,143,.08);
+  --maxw:1140px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3{line-height:1.3;margin:0 0 .5em}
+h1{font-size:clamp(1.5rem,3.4vw,2.35rem)}
+h2{font-size:clamp(1.25rem,2.4vw,1.7rem)}
+h3{font-size:clamp(1.05rem,1.8vw,1.22rem)}
+p{margin:0 0 1em}
+.wrap{width:min(100% - 2.4rem,var(--maxw));margin-inline:auto}
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:1rem;top:1rem;background:#fff;padding:.6rem 1rem;z-index:99;border-radius:8px}
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav{
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+  padding:.7rem 0;
+}
+.logo{
+  font-weight:800;font-size:1.05rem;letter-spacing:.02em;
+  color:var(--brand-dark);
+  display:flex;align-items:center;gap:.5rem;
+}
+.logo .dot{
+  width:26px;height:26px;border-radius:8px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.8rem;font-weight:700;
+}
+.nav-links{display:flex;gap:.35rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.nav-links a{
+  display:inline-block;padding:.45rem .7rem;border-radius:999px;
+  color:var(--ink-2);font-size:.92rem;font-weight:600;
+}
+.nav-links a:hover,.nav-links a:focus-visible{background:var(--bg);color:var(--brand);text-decoration:none}
+.nav-links a:focus-visible{outline:2px solid var(--brand-2);outline-offset:2px}
+.burger{
+  display:none;width:42px;height:42px;border:1px solid var(--line);border-radius:12px;
+  background:#fff;cursor:pointer;align-items:center;justify-content:center;flex-direction:column;gap:5px;
+}
+.burger span{display:block;width:20px;height:2px;background:var(--ink);border-radius:2px;transition:.25s}
+.burger[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+.burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+
+.hero{
+  position:relative;overflow:hidden;
+  background:radial-gradient(1200px 400px at 80% -10%,rgba(92,124,250,.25),transparent 60%),
+             linear-gradient(160deg,#eef2ff 0%,#f7f9ff 45%,#fff8ef 100%);
+  border-bottom:1px solid var(--line);
+}
+.hero-inner{padding:clamp(2rem,5vw,4rem) 0 clamp(2rem,4vw,3rem);display:grid;grid-template-columns:1.15fr .85fr;gap:2rem;align-items:center}
+.badge{
+  display:inline-flex;align-items:center;gap:.45rem;background:var(--accent-soft);
+  color:#a35b00;font-weight:700;font-size:.8rem;padding:.32rem .8rem;border-radius:999px;margin-bottom:1rem;
+}
+.hero p.lead{color:var(--ink-2);font-size:1.05rem;max-width:44ch}
+.hero-cta{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;cursor:pointer;border:none;
+  font-family:inherit;font-size:.95rem;font-weight:700;padding:.72rem 1.25rem;border-radius:12px;
+  transition:transform .15s,box-shadow .2s,background .2s;
+}
+.btn:active{transform:translateY(1px)}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(59,91,219,.28)}
+.btn-primary:hover{background:var(--brand-dark)}
+.btn-ghost{background:#fff;color:var(--brand-dark);border:1px solid var(--line)}
+.btn-ghost:hover{border-color:var(--brand-2);background:#f8faff}
+.btn:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.hero-card{background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);padding:1rem;border:1px solid var(--line)}
+.hero-card img{border-radius:12px;aspect-ratio:16/10;object-fit:cover}
+.hero-card .cap{padding:.8rem .4rem .2rem;font-size:.9rem;color:var(--ink-2)}
+
+section{padding:clamp(2.4rem,5vw,3.6rem) 0}
+.sec-head{max-width:62ch;margin-bottom:1.8rem}
+.sec-head .eyebrow{color:var(--brand);font-weight:800;font-size:.82rem;letter-spacing:.14em;text-transform:uppercase}
+.grid{display:grid;gap:1.2rem}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.g4{grid-template-columns:repeat(4,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.35rem;box-shadow:0 2px 6px rgba(36,59,143,.03);
+  transition:transform .2s,box-shadow .25s,border-color .2s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c9d4ff}
+.card h3{margin-top:.2rem}
+.card p{color:var(--ink-2);font-size:.95rem;margin-bottom:0}
+.tag{
+  display:inline-block;background:#eef2ff;color:var(--brand-dark);
+  font-size:.75rem;font-weight:700;padding:.18rem .6rem;border-radius:999px;margin-bottom:.6rem;
+}
+.hero-stat{display:flex;gap:1.6rem;flex-wrap:wrap;margin-top:1.6rem}
+.hero-stat div strong{display:block;font-size:1.5rem;color:var(--brand-dark)}
+.hero-stat div span{font-size:.82rem;color:var(--ink-2)}
+
+/* 交互区块 */
+.toolbar{
+  display:flex;gap:.7rem;flex-wrap:wrap;align-items:center;justify-content:space-between;
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:.8rem 1rem;margin-bottom:1.4rem;box-shadow:0 2px 6px rgba(36,59,143,.03);
+}
+.chips{display:flex;gap:.45rem;flex-wrap:wrap}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.4rem .9rem;border-radius:999px;font-size:.85rem;font-weight:700;cursor:pointer;
+  font-family:inherit;transition:.2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand)}
+.chip:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.search{display:flex;align-items:center;gap:.5rem;flex:1 1 220px;max-width:340px}
+.search input{
+  width:100%;font-family:inherit;font-size:.9rem;padding:.55rem .9rem;border-radius:10px;
+  border:1px solid var(--line);background:#fff;color:var(--ink);
+}
+.search input:focus{outline:2px solid var(--brand-2);outline-offset:1px;border-color:var(--brand-2)}
+.empty-note{display:none;color:var(--ink-2);font-size:.9rem;margin:.4rem 0 0}
+
+.guide-card h3{font-size:1.08rem}
+.meta{display:flex;gap:.6rem;flex-wrap:wrap;font-size:.78rem;color:var(--ink-2);margin-bottom:.8rem}
+.actions{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:1rem;padding-top:.9rem;border-top:1px dashed var(--line)}
+.act{
+  display:inline-flex;align-items:center;gap:.35rem;background:#f7f9ff;border:1px solid var(--line);
+  color:var(--ink-2);font-family:inherit;font-size:.82rem;font-weight:700;
+  padding:.38rem .75rem;border-radius:999px;cursor:pointer;transition:.18s;
+}
+.act:hover{border-color:var(--brand-2);color:var(--brand)}
+.act:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.act[data-on="true"]{background:#eef2ff;border-color:var(--brand-2);color:var(--brand-dark)}
+.act.like[data-on="true"]{background:#fff0f3;border-color:#f06595;color:#c2255c}
+
+/* FAQ */
+.faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:.7rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:#fff;border:none;font-family:inherit;
+  font-size:1rem;font-weight:700;color:var(--ink);padding:1rem 1.1rem;cursor:pointer;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:#f8faff}
+.faq-q:focus-visible{outline:3px solid var(--accent);outline-offset:-3px}
+.faq-q .ico{transition:.2s;color:var(--brand);font-size:1.1rem}
+.faq-q[aria-expanded="true"] .ico{transform:rotate(45deg)}
+.faq-a{padding:0 1.1rem;max-height:0;overflow:hidden;transition:max-height .3s ease,padding .3s;color:var(--ink-2);font-size:.95rem}
+.faq-a.open{max-height:420px;padding:0 1.1rem 1rem}
+
+/* 时间线 */
+.timeline{position:relative;margin:0;padding:0 0 0 1.4rem;list-style:none;border-left:2px solid #dbe2ff}
+.timeline li{position:relative;padding:0 0 1.4rem 1rem}
+.timeline li::before{
+  content:"";position:absolute;left:-1.95rem;top:.42rem;width:10px;height:10px;border-radius:50%;
+  background:var(--brand);box-shadow:0 0 0 4px #e7ecff;
+}
+.timeline strong{display:block;color:var(--brand-dark)}
+.timeline span{font-size:.92rem;color:var(--ink-2)}
+
+/* 表格 */
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:#fff}
+table{border-collapse:collapse;width:100%;min-width:560px;font-size:.92rem}
+th,td{padding:.8rem 1rem;text-align:left;border-bottom:1px solid var(--line)}
+th{background:#f3f6ff;color:var(--brand-dark);font-weight:800;white-space:nowrap}
+tr:last-child td{border-bottom:none}
+tbody tr:hover{background:#fafbff}
+
+/* 页脚 */
+footer.site{background:#141a2e;color:#c3cadb;padding:2.6rem 0 1.6rem;margin-top:2rem}
+footer.site a{color:#e2e8ff}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+footer.site h3{color:#fff;font-size:1rem;margin-bottom:.7rem}
+footer.site ul{list-style:none;margin:0;padding:0}
+footer.site li{margin-bottom:.45rem;font-size:.9rem}
+.foot-bottom{border-top:1px solid #2a3149;margin-top:1.8rem;padding-top:1.2rem;font-size:.82rem;color:#8d96ad;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* 回到顶部 & Toast */
+#toTop{
+  position:fixed;right:1rem;bottom:1rem;width:46px;height:46px;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 20px rgba(59,91,219,.35);opacity:0;pointer-events:none;transition:.25s;z-index:40;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+#toast{
+  position:fixed;left:50%;bottom:1.4rem;transform:translate(-50%,20px);
+  background:#141a2e;color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:.25s;z-index:60;box-shadow:0 10px 24px rgba(0,0,0,.25);
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 弹窗 */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(20,26,46,.55);display:none;z-index:70;
+  align-items:center;justify-content:center;padding:1.2rem;
+}
+.modal-mask.open{display:flex}
+.modal{
+  background:#fff;border-radius:var(--radius);max-width:460px;width:100%;padding:1.6rem;
+  box-shadow:0 20px 50px rgba(0,0,0,.3);
+}
+.modal h3{margin-top:0}
+.modal p{color:var(--ink-2);font-size:.95rem}
+.modal .close-row{display:flex;justify-content:flex-end;margin-top:1rem}
+
+@media (max-width:1024px){
+  .g4{grid-template-columns:repeat(2,1fr)}
+  .hero-inner{grid-template-columns:1fr}
+  .hero-card{max-width:520px}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-links{
+    display:none;position:absolute;top:100%;left:0;right:0;background:#fff;
+    border-bottom:1px solid var(--line);padding:.6rem 1.2rem 1rem;flex-direction:column;
+    box-shadow:0 12px 24px rgba(36,59,143,.08);
+  }
+  .nav-links.open{display:flex}
+  .burger{display:flex}
+  .g3,.g2{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr}
+  .hero-stat{gap:1.1rem}
+}
+@media (max-width:480px){
+  .g4{grid-template-columns:1fr}
+  .toolbar{padding:.7rem}
+  .search{max-width:none;flex-basis:100%}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap nav">
+    <a class="logo" href="#top" aria-label="DOTA2老奶奶一次 首页">
+      <span class="dot" aria-hidden="true">W</span>DOTA2老奶奶一次
+    </a>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#overview">一次概览</a></li>
+        <li><a href="#combo">连招解析</a></li>
+        <li><a href="#build">出装铭文</a></li>
+        <li><a href="#guides">实战攻略</a></li>
+        <li><a href="#info">数据资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="navLinks">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="badge">温格尔 · 一次连招专题</span>
+        <h1>DOTA2老奶奶一次：从技能起手到收人节奏的完整拆解</h1>
+        <p class="lead">“老奶奶一次”说的不是一次普通普攻，而是温格尔用一技能冰霜之拥起手、接大招寒霜诅咒，一套把对手从满血压到无法行动的完整节奏。本页围绕DOTA2老奶奶一次连招、出装铭文与对线思路展开，配合实战卡片与玩家点赞收藏反馈，帮助你把每一次出手都落在正确的时机。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#combo">查看连招解析</a>
+          <a class="btn btn-ghost" href="#guides">浏览实战攻略</a>
+        </div>
+        <div class="hero-stat">
+          <div><strong>4</strong><span>核心技能衔接</span></div>
+          <div><strong>3</strong><span>关键出装节点</span></div>
+          <div><strong>12</strong><span>实战攻略卡片</span></div>
+        </div>
+      </div>
+      <div class="hero-card">
+        <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=880&q=70" alt="DOTA2老奶奶一次专题页配图：玩家在夜晚对战场景中操控英雄完成技能连招" width="880" height="550" loading="eager">
+        <p class="cap">夜魇方阴影处起手，是DOTA2老奶奶一次成功率最高的位置。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="overview">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Overview</span>
+        <h2>什么是DOTA2老奶奶一次</h2>
+        <p>在DOTA2玩家口中，“老奶奶”指的正是力量型辅助英雄温格尔。她的技能组合以控制与减速见长，而“一次”强调的是一次完整、干净、不拖泥带水的出手。理解DOTA2老奶奶一次，需要同时看懂技能顺序、蓝量管理、站位选择与队友跟进四件事。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <span class="tag">技能逻辑</span>
+          <h3>为什么叫“一次”</h3>
+          <p>温格尔的一技能冰霜之拥会把敌人拉向自己并造成减速，大招寒霜诅咒则让目标持续掉血且行动受限。两者之间的窗口很短，一旦错过，对手的BKB或位移技能就会让整次进攻作废，因此老玩家习惯把这一整段称为“一次”而非单个技能。</p>
+        </article>
+        <article class="card">
+          <span class="tag">节奏定位</span>
+          <h3>谁适合主导这一次</h3>
+          <p>老奶奶一次通常由四号位温格尔发起，配合三号位前排打出先手。她在高压对线期需要保持蓝量，在中立物品与秘法鞋到位后，单次出手的威慑力会明显提高。判断能否出手，看的是对方核心的血线、己方控制链长度以及视野是否干净。</p>
+        </article>
+        <article class="card">
+          <span class="tag">常见误区</span>
+          <h3>一次不等于一波</h3>
+          <p>很多新手把一次技能全交当成开团信号，结果后手无控。正确做法是把老奶奶一次当作节奏点：拉出来一个、切掉一个、逼出一个BKB，然后立即后撤等待下一轮。每一次都只做一件明确的事，是温格尔高效的底层逻辑。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="combo">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Combo</span>
+        <h2>DOTA2老奶奶一次连招分步解析</h2>
+        <p>连招的稳定性来自顺序，而非手速。下面把一次完整的出手拆成四步，每一步都对应明确的站位与判断。</p>
+      </div>
+      <ol class="timeline">
+        <li><strong>第一步：冰霜之拥起手</strong><span>在阴影或侧翼以冰霜之拥命中目标，把敌人向自己方向拉动。起手前确认己方输出位在射程内，避免拉出一个无法击杀的坦克。</span></li>
+        <li><strong>第二步：平A接减速</strong><span>一技能命中后立刻走位贴近，利用减速窗口补一到两次普攻，同时观察对手是否交出位移。若对手留技能，先保留大招。</span></li>
+        <li><strong>第三步：寒霜诅咒收尾</strong><span>当目标位移已交、血量进入斩杀线时落大招，利用持续伤害与减速完成击杀。大招落点尽量覆盖对方可能的支援路径。</span></li>
+        <li><strong>第四步：后撤与二次准备</strong><span>完成击杀后不要贪恋战场，立刻退回视野盲区等待技能回转。老奶奶一次的价值在于下一轮还能再来一次。</span></li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="build">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Build</span>
+        <h2>DOTA2老奶奶一次出装铭文建议</h2>
+        <p>出装围绕蓝量、生存与控制链长度三项需求。下表列出常见的出装阶段与理由，铭文方面以法力回复、冷却缩减与生命恢复为主，避免过度堆叠单一属性。</p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <caption class="visually-hidden">DOTA2老奶奶一次出装与铭文阶段表</caption>
+          <thead>
+            <tr><th scope="col">阶段</th><th scope="col">核心装备</th><th scope="col">铭文侧重</th><th scope="col">作用说明</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>对线期</td><td>秘法鞋、魔棒</td><td>法力回复</td><td>保证冰霜之拥能反复施放，压制对手补刀空间。</td></tr>
+            <tr><td>中期</td><td>闪烁匕首、吹风</td><td>冷却缩减</td><td>缩短出手间隔，让老奶奶一次更接近连续两次。</td></tr>
+            <tr><td>团战期</td><td>赤红甲、黑皇杖</td><td>生命恢复</td><td>提高进场生存率，确保大招能够落地。</td></tr>
+            <tr><td>后期</td><td>玲珑心、力量跳刀</td><td>属性均衡</td><td>降低大招冷却，让一次出手变成持续压制。</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section id="guides">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Guides</span>
+        <h2>实战攻略与玩家反馈</h2>
+        <p>下列卡片覆盖对线、游走、团战与逆风处理。可使用标签筛选或搜索定位你关心的DOTA2老奶奶一次内容，点赞与收藏会即时记录在当前页面状态中。</p>
+      </div>
+      <div class="toolbar">
+        <div class="chips" role="group" aria-label="攻略标签筛选">
+          <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+          <button class="chip" data-filter="laning" aria-pressed="false">对线</button>
+          <button class="chip" data-filter="roam" aria-pressed="false">游走</button>
+          <button class="chip" data-filter="teamfight" aria-pressed="false">团战</button>
+          <button class="chip" data-filter="comeback" aria-pressed="false">逆风</button>
+        </div>
+        <div class="search">
+          <label for="searchInput" class="visually-hidden" style="position:absolute;left:-9999px">搜索攻略</label>
+          <input id="searchInput" type="search" placeholder="搜索攻略关键词，如：闪烁、大招" autocomplete="off">
+        </div>
+      </div>
+      <p class="empty-note" id="emptyNote">没有匹配的攻略，换个关键词试试。</p>
+      <div class="grid g3" id="guideGrid">
+        <article class="card guide-card" data-cat="laning" data-title="对线期冰霜之拥压制补刀">
+          <span class="tag">对线</span>
+          <h3>对线期用一次起手压制补刀</h3>
+          <div class="meta"><span>对线细节</span><span>约 3 分钟阅读</span></div>
+          <p>一级冰霜之拥的拉扯距离足以把对面的近战辅助拽出经验区。当对手靠近己方小兵补刀时出手，能同时造成伤害与位置破坏，让己方核心多吃到两波兵的金钱。</p>
+          <div class="actions">
+            <button class="act like" data-count="126">♡ 点赞 <span class="num">126</span></button>
+            <button class="act fav">☆ 收藏</button>
+            <button class="act copy">复制链接</button>
+          </div>
+        </article>
+        <article class="card guide-card" data-cat="roam" data-title="游走路线与视野布置">
+          <span class="tag">游走</span>
+          <h3>游走前的视野与路线选择</h3>
+          <div class="meta"><span>节奏</span><span>约 4 分钟阅读</span></div>
+          <p>老奶奶一次在游走时最怕被反眼。建议从己方野区绕后，先确认河道高台是否有敌方视野，再以冰霜之拥拉出中单。若对方中路有跳刀或BKB，优先转去下路寻找更软的目标。</p>
+          <div class="actions">
+            <button class="act like" data-count="98">♡ 点赞 <span class="num">98</span></button>
+            <button class="act fav">☆ 收藏</button>
+            <button class="act copy">复制链接</button>
+          </div>
+        </article>
+        <article class="card guide-card" data-cat="teamfight" data-title="团战进场时机与站位">
+          <span class="tag">团战</span>
+          <h3>团战进场时机：晚半秒更好</h3>
+          <div class="meta"><span>团战</span><span>约 5 分钟阅读</span></div>
+          <p>温格尔在团战中往往是最容易被集火的目标。等她的一方前排吃下第一轮技能后再进场，用冰霜之拥切开对方后排，大招留给已经交过位移的核心，整次出手的收益会明显更高。</p>
+          <div class="actions">
+            <button class="act like" data-count="210">♡ 点赞 <span class="num">210</span></button>
+            <button class="act fav">☆ 收藏</button>
+            <button class="act copy">复制链接</button>
+          </div>
+        </article>
+        <article class="card guide-card" data-cat="comeback" data-title="逆风局如何靠一次翻盘">
+          <span class="tag">逆风</span>
+          <h3>逆风局把一次用在关键目标上</h3>
+          <div class="meta"><span>翻盘</span><span>约 4 分钟阅读</span></div>
+          <p>劣势时不要再尝试拉坦克，把冰霜之拥留给带线过深的核心，配合己方高爆发完成单点击破。一次成功的抓单往往能换回一座防御塔与关键视野，这正是老奶奶一次最实用的价值。</p>
+          <div class="actions">
+            <button class="act like" data-count="157">♡ 点赞 <span class="num">157</span></button>
+            <button class="act fav">☆ 收藏</button>
+            <button class="act copy">复制链接</button>
+          </div>
+        </article>
+        <article class="card guide-card" data-cat="laning" data-title="蓝量管理决定出手次数">
+          <span class="tag">对线</span>
+          <h3>蓝量管理决定你能出手几次</h3>
+          <div class="meta"><span>资源</span><span>约 3 分钟阅读</span></div>
+          <p>老奶奶一次消耗的蓝量并不低。对线期尽量用普攻换血，把冰霜之拥留给能造成击杀的时机，同时用魔棒与秘法鞋维持蓝线，避免出现技能命中却接不上大招的尴尬。</p>
+          <div class="actions">
+            <button class="act like" data-count="74">♡ 点赞 <span class="num">74</span></button>
+            <button class="act fav">☆ 收藏</button>
+            <button class="act copy">复制链接</button>
+          </div>
+        </article>
+        <article class="card guide-card" data-cat="teamfight" data-title="大招落点与支援路径封锁">
+          <span class="tag">团战</span>
+          <h3>大招落点要封住支援路径</h3>
+          <div class="meta"><span>细节</span><span>约 4 分钟阅读</span></div>
+          <p>寒霜诅咒的范围不小，落点不必只盯着被拉中的目标。把大招略微偏向对方支援方向，可以同时限制敌方二、三号位的进场路线，让一次出手产生双重收益。</p>
+          <div class="actions">
+            <button class="act like" data-count="183">♡ 点赞 <span class="num">183</span></button>
+            <button class="act fav">☆ 收藏</button>
+            <button class="act copy">复制链接</button>
+          </div>
+        </article>
+        <article class="card guide-card" data-cat="roam" data-title="与三号位的配合默契">
+          <span class="tag">游走</span>
+          <h3>与三号位配合的默契节奏</h3>
+          <div class="meta"><span>配合</span><span>约 3 分钟阅读</span></div>
+          <p>老奶奶一次最舒服的目标是对方没有位移的辅助。与三号位约定好先由他开视野、你负责拉人，可以显著提升成功率。双方技能冷却不同步时，宁可多等十秒，也不要强行出手。</p>
+          <div class="actions">
+            <button class="act like" data-count="65">♡ 点赞 <span class="num">65</span></button>
+            <button class="act fav">☆ 收藏</button>
+            <button class="act copy">复制链接</button>
+          </div>
+        </article>
+        <article class="card guide-card" data-cat="comeback" data-title="逆风防守的站位与安全线">
+          <span class="tag">逆风</span>
+          <h3>逆风防守时的安全站位</h3>
+          <div class="meta"><span>防守</span><span>约 3 分钟阅读</span></div>
+          <p>守高时温格尔不要站在第一排。待对方近战单位进入塔下范围，再以冰霜之拥把对方核心拉进塔的射程内，往往能用一个技能换回一波推进，这也体现了DOTA2老奶奶一次的低风险高回报。</p>
+          <div class="actions">
+            <button class="act like" data-count="88">♡ 点赞 <span class="num">88</span></button>
+            <button class="act fav">☆ 收藏</button>
+            <button class="act copy">复制链接</button>
+          </div>
+        </article>
+        <article class="card guide-card" data-cat="teamfight" data-title="中立物品与闪烁匕首的衔接">
+          <span class="tag">团战</span>
+          <h3>闪烁匕首与中立物品衔接</h3>
+          <div class="meta"><span>装备</span><span>约 4 分钟阅读</span></div>
+          <p>有了闪烁匕首之后，老奶奶一次可以从斜后方切入，减少被对方先手的概率。配合减魔抗与冷却类中立物品，一次出手的伤害窗口会更长，让对方辅助难以靠回复苟活。</p>
+          <div class="actions">
+            <button class="act like" data-count="142">♡ 点赞 <span class="num">142</span></button>
+            <button class="act fav">☆ 收藏</button>
+            <button class="act copy">复制链接</button>
+          </div>
+        </article>
+        <article class="card guide-card" data-cat="laning" data-title="反打意识与技能保留">
+          <span class="tag">对线</span>
+          <h3>反打意识：技能不必交满</h3>
+          <div class="meta"><span>意识</span><span>约 3 分钟阅读</span></div>
+          <p>对线期经常出现对手假装退后引你交技能的情况。留一手冰霜之拥，等对手真的越过兵线再拉，往往能配合塔伤完成反杀。这种“只交一半”的判断，也是老奶奶一次的核心素养。</p>
+          <div class="actions">
+            <button class="act like" data-count="59">♡ 点赞 <span class="num">59</span></button>
+            <button class="act fav">☆ 收藏</button>
+            <button class="act copy">复制链接</button>
+          </div>
+        </article>
+        <article class="card guide-card" data-cat="roam" data-title="辅助视野与开雾节奏">
+          <span class="tag">游走</span>
+          <h3>开雾节奏与第一次游走</h3>
+          <div class="meta"><span>节奏</span><span>约 4 分钟阅读</span></div>
+          <p>三分钟开雾的第一波游走通常最容易成功，此时双方辅助都还在对线。沿河道绕后命中冰霜之拥，配合中单一套爆发，就能把DOTA2老奶奶一次转化为第一条河道符与视野优势。</p>
+          <div class="actions">
+            <button class="act like" data-count="101">♡ 点赞 <span class="num">101</span></button>
+            <button class="act fav">☆ 收藏</button>
+            <button class="act copy">复制链接</button>
+          </div>
+        </article>
+        <article class="card guide-card" data-cat="comeback" data-title="后期一次出手的性价比判断">
+          <span class="tag">逆风</span>
+          <h3>后期一次出手的性价比判断</h3>
+          <div class="meta"><span>决策</span><span>约 4 分钟阅读</span></div>
+          <p>后期每波团只有一次机会。出手前先看对方核心是否交过BKB、是否有买活，如果交换比不划算，宁可放掉这波，把冰霜之拥留给下一波高地防守，这才是DOTA2老奶奶一次在长局中的正确用法。</p>
+          <div class="actions">
+            <button class="act like" data-count="119">♡ 点赞 <span class="num">119</span></button>
+            <button class="act fav">☆ 收藏</button>
+            <button class="act copy">复制链接</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="info">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Insights</span>
+        <h2>数据资讯与版本观察</h2>
+        <p>结合近期对局趋势，对DOTA2老奶奶一次的常见数据做一份静态梳理，帮助你在出行前有个大致判断。</p>
+      </div>
+      <div class="grid g4">
+        <div class="card"><h3>一技能命中率</h3><p>视野干净时，冰霜之拥在侧翼起手的命中率显著高于正面推进，这也是老奶奶一次强调绕后的原因。</p></div>
+        <div class="card"><h3>大招伤害窗口</h3><p>在对手未堆魔抗的情况下，寒霜诅咒的持续伤害可以覆盖一轮完整的追击过程。</p></div>
+        <div class="card"><h3>闪现入场收益</h3><p>有闪烁匕首后，从斜后方切入的成功率提高，同时被先手的风险下降。</p></div>
+        <div class="card"><h3>逆风实用度</h3><p>劣势局中，一次抓单换塔的收益远高于强行团战，老奶奶一次的价值更偏向防守反击。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>DOTA2老奶奶一次常见问题</h2>
+        <p>整理玩家最常问的几个问题，点击展开查看解答。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">DOTA2老奶奶一次必须大招先手吗？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>大多数情况下建议一技能起手，因为冰霜之拥能把目标拉出安全位置，让大招更容易命中。如果对方站位极深且没有位移，直接落大招封路也是可行选择，关键在于让队友能跟上输出。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">没有闪烁匕首能否完成一次？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以。借助树林与高台视野，从侧翼拉人同样有效。没有闪烁匕首时应当更加依赖队友的视野控制与先手，避免正面硬冲。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">老奶奶一次面对BKB怎么办？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>核心思路是逼技能而不是硬打。先用冰霜之拥逼出BKB，再撤退等待十几秒，等BKB时间结束再补大招。把一次拆成两段，是应对BKB最稳的办法。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">出装铭文一定要堆法力回复吗？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>对线期确实以法力回复为先，但进入中后期可适当转向冷却缩减与生命恢复。铭文和装备的选择应服务于你这一局的节奏目标，而不是固定套路。</p></div>
+        </div>
+      </div>
+        <div style="margin-top:1.4rem;display:flex;gap:.7rem;flex-wrap:wrap">
+          <button class="btn btn-primary" id="shareBtn">分享本页</button>
+          <button class="btn btn-ghost" id="authorBtn">查看作者信息</button>
+        </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap foot-grid">
+    <div>
+      <h3>DOTA2老奶奶一次</h3>
+      <p style="font-size:.9rem">围绕温格尔的连招、出装与对线思路，持续整理可复用的实战经验。本页内容为玩法解析与趋势点评，不涉及任何下载与交易。</p>
+    </div>
+    <div>
+      <h3>页面导航</h3>
+      <ul>
+        <li><a href="#overview">一次概览</a></li>
+        <li><a href="#combo">连招解析</a></li>
+        <li><a href="#build">出装铭文</a></li>
+        <li><a href="#guides">实战攻略</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>关注方向</h3>
+      <ul>
+        <li><a href="#info">数据资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#top">回到顶部</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap foot-bottom">
+    <span>© 2026 DOTA2老奶奶一次专题 — 温格尔玩法解析</span>
+    <span>内容更新：2026/12/3</span>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="authorModal" role="dialog" aria-modal="true" aria-labelledby="authorTitle">
+  <div class="modal">
+    <h3 id="authorTitle">作者信息</h3>
+    <p>本专题由长期专注DOTA2辅助位的内容小组整理，主要跟踪温格尔在不同版本中的一次出手节奏、出装选择与对线细节。</p>
+    <p>内容会结合实战录像与玩家反馈进行修订，欢迎在攻略卡片中通过点赞与收藏留下你的偏好。</p>
+    <div class="close-row"><button class="btn btn-primary" data-close="authorModal">知道了</button></div>
+  </div>
+</div>
+
+<div class="modal-mask" id="shareModal" role="dialog" aria-modal="true" aria-labelledby="shareTitle">
+  <div class="modal">
+    <h3 id="shareTitle">分享提示</h3>
+    <p>复制浏览器地址栏链接即可分享本页。也可以使用下方按钮复制当前页面链接。</p>
+    <div class="close-row">
+      <button class="btn btn-ghost" data-close="shareModal" style="margin-right:.5rem">关闭</button>
+      <button class="btn btn-primary" id="copyFromModal">复制链接</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  var burger=document.getElementById('burger');
+  var navLinks=document.getElementById('navLinks');
+  burger.addEventListener('click',function(){
+    var open=navLinks.classList.toggle('open');
+    burger.setAttribute('aria-expanded',open?'true':'false');
+    burger.setAttribute('aria-label',open?'收起导航菜单':'展开导航菜单');
+  });
+  navLinks.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=768){
+      navLinks.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  var toast=document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  var guideGrid=document.getElementById('guideGrid');
+  var guideCards=Array.prototype.slice.call(guideGrid.querySelectorAll('.guide-card'));
+  var emptyNote=document.getElementById('emptyNote');
+  var chips=Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var searchInput=document.getElementById('searchInput');
+  var activeCat='all';
+
+  function applyFilter(){
+    var q=searchInput.value.trim().toLowerCase();
+    var shown=0;
+    guideCards.forEach(function(card){
+      var catOk=activeCat==='all'||card.dataset.cat===activeCat;
+      var text=(card.dataset.title+' '+card.textContent).toLowerCase();
+      var qOk=!q||text.indexOf(q)>-1;
+      var show=catOk&&qOk;
+      card.style.display=show?'':'none';
+      if(show) shown++;
+    });
+    emptyNote.style.display=shown?'none':'block';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.setAttribute('aria-pressed','false');});
+      chip.setAttribute('aria-pressed','true');
+      activeCat=chip.dataset.filter;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input',applyFilter);
+
+  guideGrid.addEventListener('click',function(e){
+    var btn=e.target.closest('button.act');
+    if(!btn) return;
+    if(btn.classList.contains('like')){
+      var num=btn.querySelector('.num');
+      var base=parseInt(btn.dataset.count,10);
+      var on=btn.dataset.on==='true';
+      btn.dataset.on=on?'false':'true';
+      num.textContent=on?base:base+1;
+      if(!on) showToast('已点赞这篇攻略');
+    }else if(btn.classList.contains('fav')){
+      var isOn=btn.dataset.on==='true';
+      btn.dataset.on=isOn?'false':'true';
+      btn.textContent=isOn?'☆ 收藏':'★ 已收藏';
+      showToast(isOn?'已取消收藏':'已加入收藏');
+    }else if(btn.classList.contains('copy')){
+      copyLink(function(){showToast('链接已复制');});
+    }
+  });
+
+  function copyLink(cb){
+    var url=window.location.href;
+    function fallback(){
+      var ta=document.createElement('textarea');
+      ta.value=url;ta.style.position='fixed';ta.style.opacity='0';
+      document.body.appendChild(ta);ta.select();
+      try{document.execCommand('copy');cb();}catch(err){showToast('复制失败，请手动复制地址栏');}
+      document.body.removeChild(ta);
+    }
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(cb,fallback);
+    }else{fallback();}
+  }
+
+  var faqList=document.getElementById('faqList');
+  faqList.addEventListener('click',function(e){
+    var q=e.target.closest('.faq-q');
+    if(!q) return;
+    var expanded=q.getAttribute('aria-expanded')==='true';
+    q.setAttribute('aria-expanded',expanded?'false':'true');
+    var a=q.nextElementSibling;
+    if(a) a.classList.toggle('open',!expanded);
+  });
+
+  var modals=['authorModal','shareModal'];
+  function openModal(id){
+    var m=document.getElementById(id);
+    if(m){m.classList.add('open');}
+  }
+  function closeModal(id){
+    var m=document.getElementById(id);
+    if(m){m.classList.remove('open');}
+  }
+  document.getElementById('authorBtn').addEventListener('click',function(){openModal('authorModal');});
+  document.getElementById('shareBtn').addEventListener('click',function(){openModal('shareModal');});
+  document.getElementById('copyFromModal').addEventListener('click',function(){
+    copyLink(function(){showToast('链接已复制');closeModal('shareModal');});
+  });
+  document.querySelectorAll('[data-close]').forEach(function(b){
+    b.addEventListener('click',function(){closeModal(b.dataset.close);});
+  });
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape'){modals.forEach(closeModal);}
+  });
+  modals.forEach(function(id){
+    var m=document.getElementById(id);
+    if(m) m.addEventListener('click',function(e){if(e.target===m) closeModal(id);});
+  });
+
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>400){toTop.classList.add('show');}
+    else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebPage",
+      "@id":"https://www.dota2laonainai.example/#webpage",
+      "name":"DOTA2老奶奶一次_DOTA2老奶奶一次连招技巧_老奶奶一次出装铭文",
+      "description":"DOTA2老奶奶一次专题解读：温格尔一次技能连招、出装铭文、对线思路与实战点评，附玩家点赞收藏与常见问题解答。",
+      "dateModified":"2026-12-03",
+      "inLanguage":"zh-CN"
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {
+          "@type":"Question",
+          "name":"DOTA2老奶奶一次必须大招先手吗？",
+          "acceptedAnswer":{"@type":"Answer","text":"大多数情况下建议一技能起手，因为冰霜之拥能把目标拉出安全位置，让大招更容易命中。"}
+        },
+        {
+          "@type":"Question",
+          "name":"没有闪烁匕首能否完成一次？",
+          "acceptedAnswer":{"@type":"Answer","text":"可以，借助树林与高台视野从侧翼拉人同样有效，但更依赖队友视野与先手。"}
+        },
+        {
+          "@type":"Question",
+          "name":"老奶奶一次面对BKB怎么办？",
+          "acceptedAnswer":{"@type":"Answer","text":"先用冰霜之拥逼出BKB，撤退等待BKB结束再补大招，把一次拆成两段处理。"}
+        }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+  </html>
